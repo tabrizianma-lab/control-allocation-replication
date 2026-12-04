@@ -1,0 +1,23 @@
+{
+  "arms": 80,
+  "failed": [],
+  "excluded": [],
+  "matrix_effects": {
+    "scp41": 0.25,
+    "scp42": 0.125,
+    "scp43": 0.125,
+    "scp44": 0.125,
+    "scp45": 0.125,
+    "scp46": 0.125,
+    "scp47": 0.25,
+    "scp48": 0.125,
+    "scp49": 0.125,
+    "scp410": 0.125
+  },
+  "mean_risk_difference": 0.15,
+  "mean_extra_spending": 341.225,
+  "leave_one_out_range": [
+    0.1388888888888889,
+    0.1527777777777778
+  ]
+}

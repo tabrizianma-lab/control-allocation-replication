@@ -1,0 +1,15 @@
+{
+  "code/run_v2_coverage_science.py": "9474aa8fbd7259358a26a30e4d1c5251e88ece98a0bd91e6cae0980150ae3fba",
+  "code/run_v2_multiroute.py": "0778346c6cc7e33ee0848fe328f4f092eaf251889fa671385292fad7b4001326",
+  "code/run_v2_multiroute_compare.py": "5868f5d3db4059a4156f97f59808759e5a94807630d2b561a1607bf8c883add6",
+  "data/cohort_flow.csv": "45c41cc675f97ce358817b3a5d2ccab50c2e2bd90e0d188cd2551aff40d17eae",
+  "data/instances.json": "d607afaca046beb19e302f9a6dc55528ed6cdedac7dad821c1632f27f06de4b1",
+  "reference/allocations.csv": "ec7c7c2f5e93a3afd1ab25a3ff28265b56e541b4f61ffe90c5d94ef216297eee",
+  "reference/large_quality.csv": "23451d5aad9f8f61d48bed4f7eecfda7df825e7843c5dbdb9667396329d00ef4",
+  "reference/paired_seed_effects.csv": "62bfd03afa65dac50ca51f5bc430f1cc59d0e4e05069353e42eba28454ecaf62",
+  "reference/primary_test.csv": "686059870fe76424e5bda498f2f266a0111ca7616e2841ed8245d10c2172d57f",
+  "reference/primary_test.json": "63302b43414076fe04df9675e7258d2df4ebc0a9bfd60340aceb0c6b7e06bf01",
+  "reference/protocol.json": "7e2924341dcc716e0fd7e188116ec0ac09633fd0efb723fa18507abdca69587f",
+  "reference/small_quality.csv": "67e2fa873416525deb33dd03e1953b7f7b19982cab5f7f4d15e87a2d44cd38fd",
+  "verify.py": "f8801f02a3d367e36580a27f7cdc345b6ddac82b05c730251d880b3e4997af89"
+}

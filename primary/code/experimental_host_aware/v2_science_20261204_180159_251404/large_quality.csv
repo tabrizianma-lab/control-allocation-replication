@@ -1,0 +1,9 @@
+n,method,instances,mean_risk,risk_below_one
+22,Single,12,1.0,0
+32,Single,12,1.0,0
+22,Pair,12,1.0,0
+32,Pair,12,1.0,0
+22,Pair + swap,12,1.0,0
+32,Pair + swap,12,1.0,0
+22,Coverage,12,0.7502083333333334,11
+32,Coverage,12,0.7522083333333334,12

@@ -1,0 +1,10 @@
+{
+  "seeds": 60,
+  "wins": 5,
+  "ties": 25,
+  "losses": 30,
+  "mean_improvement": -0.022538095238095236,
+  "bootstrap_low": -0.041523809523809525,
+  "bootstrap_high": -0.0021476190476190458,
+  "two_sided_sign_p": 2.2361520677804947e-05
+}

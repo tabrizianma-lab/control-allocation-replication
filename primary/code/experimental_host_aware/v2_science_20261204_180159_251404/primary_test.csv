@@ -1,0 +1,2 @@
+seeds,wins,ties,losses,mean_improvement,bootstrap_low,bootstrap_high,two_sided_sign_p
+60,5,25,30,-0.022538095238095236,-0.041523809523809525,-0.0021476190476190458,2.2361520677804947e-05

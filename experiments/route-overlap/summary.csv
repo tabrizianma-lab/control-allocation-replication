@@ -1,0 +1,3 @@
+metric,concentrated,dispersed,mean_delta,lower,tie,higher
+min_cover_cost,6,6.75,-0.75,10,4,2
+risk,0.975,1,-0.025,1,15,0

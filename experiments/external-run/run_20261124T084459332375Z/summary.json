@@ -1,0 +1,247 @@
+{
+  "instances": [
+    {
+      "instance": "scp41",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mean_risk": 0.25,
+      "enabled_extra_cost": [
+        49,
+        245,
+        463,
+        463
+      ],
+      "enabled_extra_covered": [
+        99,
+        179,
+        200,
+        200
+      ]
+    },
+    {
+      "instance": "scp42",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        49,
+        246,
+        496,
+        626
+      ],
+      "enabled_extra_covered": [
+        89,
+        171,
+        196,
+        200
+      ]
+    },
+    {
+      "instance": "scp43",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        50,
+        248,
+        490,
+        598
+      ],
+      "enabled_extra_covered": [
+        88,
+        170,
+        196,
+        200
+      ]
+    },
+    {
+      "instance": "scp44",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        49,
+        249,
+        488,
+        548
+      ],
+      "enabled_extra_covered": [
+        105,
+        176,
+        198,
+        200
+      ]
+    },
+    {
+      "instance": "scp45",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        49,
+        245,
+        488,
+        592
+      ],
+      "enabled_extra_covered": [
+        88,
+        171,
+        196,
+        200
+      ]
+    },
+    {
+      "instance": "scp46",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        51,
+        256,
+        500,
+        615
+      ],
+      "enabled_extra_covered": [
+        97,
+        169,
+        194,
+        200
+      ]
+    },
+    {
+      "instance": "scp47",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.5,
+        0.5
+      ],
+      "mean_risk": 0.25,
+      "enabled_extra_cost": [
+        48,
+        241,
+        476,
+        476
+      ],
+      "enabled_extra_covered": [
+        100,
+        181,
+        200,
+        200
+      ]
+    },
+    {
+      "instance": "scp48",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        51,
+        259,
+        504,
+        533
+      ],
+      "enabled_extra_covered": [
+        90,
+        172,
+        199,
+        200
+      ]
+    },
+    {
+      "instance": "scp49",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        51,
+        259,
+        514,
+        748
+      ],
+      "enabled_extra_covered": [
+        87,
+        159,
+        189,
+        200
+      ]
+    },
+    {
+      "instance": "scp410",
+      "paired_risk": [
+        0.0,
+        0.0,
+        0.0,
+        0.5
+      ],
+      "mean_risk": 0.125,
+      "enabled_extra_cost": [
+        49,
+        248,
+        483,
+        556
+      ],
+      "enabled_extra_covered": [
+        102,
+        176,
+        197,
+        200
+      ]
+    }
+  ],
+  "missing_pairs": 0,
+  "bounds": [
+    0.15,
+    0.15
+  ],
+  "mean": 0.15,
+  "wtl": [
+    10,
+    0,
+    0
+  ],
+  "loo": [
+    0.1388888888888889,
+    0.1527777777777778,
+    0.1527777777777778,
+    0.1527777777777778,
+    0.1527777777777778,
+    0.1527777777777778,
+    0.1388888888888889,
+    0.1527777777777778,
+    0.1527777777777778,
+    0.1527777777777778
+  ]
+}

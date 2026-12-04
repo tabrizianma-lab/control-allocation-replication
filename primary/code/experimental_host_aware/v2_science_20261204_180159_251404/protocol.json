@@ -1,0 +1,18 @@
+{
+  "plan": {
+    "primary": "Coverage versus Pair + swap: for each independent seed, average baseline risk minus candidate risk over budgets 0..6. Two-sided exact sign test conditional on non-ties; alpha=.05. Tests win/loss balance, not mean improvement.",
+    "small": "60 distinct seeds: 91000..91059. Independently for each seed draw one size uniformly from (6,3),(8,5),(10,7) with a separate deterministic RNG. Same instance at all seven budgets.",
+    "large": "Descriptive only: (22,15) and (32,21), 12 distinct seeds per size starting at 92000 and 92100. Budget n//3. No exact or nominal enumeration; report risk, not gaps.",
+    "effect": "Mean paired improvement and percentile interval (10000 seed-block bootstrap draws, seed 718). Positive favors Coverage. Interpret conditional on this generator. No further significance tests.",
+    "algorithm": "Single additions only: prioritize positive worst-risk reduction per cost; on ties prefer more newly covered routes per added cost, then cheaper control, then lower ID. Permit zero-risk-gain moves only when they cover new routes. No swaps, no restarts.",
+    "scope": "Synthetic route-level prevention under fixed box uncertainty only. Timing exploratory, single call per cell, no scalability inference."
+  },
+  "code_hashes": {
+    "run_v2_coverage_science.py": "9474aa8fbd7259358a26a30e4d1c5251e88ece98a0bd91e6cae0980150ae3fba",
+    "run_v2_multiroute.py": "0778346c6cc7e33ee0848fe328f4f092eaf251889fa671385292fad7b4001326",
+    "run_v2_multiroute_compare.py": "5868f5d3db4059a4156f97f59808759e5a94807630d2b561a1607bf8c883add6"
+  },
+  "python": "3.14.0 (tags/v3.14.0:ebf955d, Oct  7 2025, 10:15:03) [MSC v.1944 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.19045-SP0",
+  "matplotlib": "3.10.7"
+}

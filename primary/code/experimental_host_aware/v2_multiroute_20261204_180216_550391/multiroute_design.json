@@ -1,0 +1,53 @@
+{
+  "sizes": [
+    [
+      6,
+      3
+    ],
+    [
+      8,
+      5
+    ],
+    [
+      10,
+      7
+    ]
+  ],
+  "seeds": [
+    17,
+    43,
+    97
+  ],
+  "budgets": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+  ],
+  "heldout_count_per_instance": 200,
+  "heldout_seed_offset": 100000,
+  "methods": [
+    "exact_nominal",
+    "exact_robust",
+    "greedy_robust"
+  ],
+  "assumptions": [
+    "All parameters and route memberships are synthetic; no CVEs or empirical calibration.",
+    "Route-level prevention abstraction only. No detection, response timing, AND graph, adaptive or simultaneous attacks.",
+    "Attacker chooses one fixed route knowing parameters and allocation before random outcomes.",
+    "Each deployed control blocks with the specified probability conditional on reaching it after all prior controls failed.",
+    "These conditional efficacies are stipulated invariant across route and upstream deployed subsets; this is a strong model restriction.",
+    "Route success is the product of residual conditional probabilities in ascending control-ID order; risk is maximum route success.",
+    "Shared controls cost once and use the same efficacy coordinate on every covered route. Joint outcomes across routes are not needed for one-route attacks.",
+    "Uncertainty is a Cartesian box; risk is coordinatewise nonincreasing in efficacy, so all lower bounds attain the exact box maximum.",
+    "Held-out points are independent uniform draws inside the box, not real-world operating probabilities.",
+    "Exact ties within 1e-12 are broken by minimum cost then mask ID; all primary minimizers are recorded.",
+    "Greedy uses current worst-case risk reduction per cost, breaks ties by lower cost then ID, stops at no positive gain. No look-ahead.",
+    "Zero-gain stopping can fail under route complementarity; this weak baseline is not representative of all heuristics.",
+    "Grid sizes/seeds are fixed before execution; no instances are removed based on results.",
+    "Only small-instance exactness and baseline behavior are evaluated; no scalability or general security superiority claim."
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "instances_sha256": "29bdbf857c124612f6c524c41da812512653e3eaad674bb35aae443637e2d4f6",
+  "rows": 252,
+  "positive_gap_counts": {
+    "greedy_pair": 9,
+    "greedy_pair_swap": 8,
+    "greedy_single": 29,
+    "nominal_robust_tie": 3
+  },
+  "selection_digest": "990e7bac265396563c0ebcc0b7ba222211f96e0174780ab5caa488b0d59fcdb4",
+  "scope": "Diagnostic reuse of nine synthetic instances; timings single-run only."
+}

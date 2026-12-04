@@ -1,0 +1,10 @@
+{
+  "python": "3.11.16 (main, Sep  1 2026, 00:14:22) [GCC 12.2.0]",
+  "platform": "Linux-4.19.0-gvisor-x86_64-with-glibc2.36",
+  "machine": "x86_64",
+  "logical_cpus": 2,
+  "solver": "d5b94b982b063a2d5f77aa17219dc9412d243cedd0ca29cad636b24f0d6b01f2",
+  "runner": "cc3786cb1deada8598638be77633892de6e3a473bf97dcf7478ab441e7621898",
+  "seed": null,
+  "deadline_seconds": 120
+}
