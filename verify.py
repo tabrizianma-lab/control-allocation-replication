@@ -25,6 +25,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument('--integrity-only', action='store_true')
+    mode.add_argument('--exact-gap-only', action='store_true')
     mode.add_argument('--replay-primary', action='store_true')
     args = parser.parse_args()
     for line in (ROOT/'SHA256SUMS').read_text().splitlines():
@@ -33,6 +34,9 @@ def main():
             raise SystemExit(f'FAIL: checksum mismatch: {name}')
     print('PASS: release checksums', flush=True)
     if args.integrity_only:
+        return
+    run(ROOT/'supplement_exact_gap.py', '--verify')
+    if args.exact_gap_only:
         return
     run(ROOT/'primary/verify.py')
     with tempfile.TemporaryDirectory() as tmp:

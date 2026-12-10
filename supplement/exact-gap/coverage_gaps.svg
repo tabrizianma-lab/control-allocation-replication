@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="450" viewBox="0 0 860 450" role="img"><title>Coverage risk minus solver-reference risk by instance</title><g font-family="sans-serif" fill="#182833">
+<text x="20" y="30" font-size="19">Coverage risk minus solver-reference risk (probability units)</text>
+<text x="76" y="61">22 controls, budget 7</text>
+<path d="M76 80v307" stroke="#ccd2d4"/>
+<text x="76" y="406" font-size="12" text-anchor="middle">0</text>
+<path d="M148 80v307" stroke="#ccd2d4"/>
+<text x="148" y="406" font-size="12" text-anchor="middle">0.25</text>
+<path d="M220 80v307" stroke="#ccd2d4"/>
+<text x="220" y="406" font-size="12" text-anchor="middle">0.5</text>
+<path d="M292 80v307" stroke="#ccd2d4"/>
+<text x="292" y="406" font-size="12" text-anchor="middle">0.75</text>
+<path d="M364 80v307" stroke="#ccd2d4"/>
+<text x="364" y="406" font-size="12" text-anchor="middle">1</text>
+<text x="67" y="95" text-anchor="end" font-size="12">92000</text><path d="M76 91H133.6000" stroke="#465c69"/><circle cx="133.6000" cy="91" r="4" fill="#134f67"/>
+<text x="67" y="121" text-anchor="end" font-size="12">92001</text><path d="M76 117H133.6000" stroke="#465c69"/><circle cx="133.6000" cy="117" r="4" fill="#134f67"/>
+<text x="67" y="147" text-anchor="end" font-size="12">92002</text><path d="M76 143H133.6000" stroke="#465c69"/><circle cx="133.6000" cy="143" r="4" fill="#134f67"/>
+<text x="67" y="173" text-anchor="end" font-size="12">92003</text><path d="M76 169H191.2000" stroke="#465c69"/><circle cx="191.2000" cy="169" r="4" fill="#134f67"/>
+<text x="67" y="199" text-anchor="end" font-size="12">92004</text><path d="M76 195H133.6000" stroke="#465c69"/><circle cx="133.6000" cy="195" r="4" fill="#134f67"/>
+<text x="67" y="225" text-anchor="end" font-size="12">92005</text><path d="M76 221H105.5200" stroke="#465c69"/><circle cx="105.5200" cy="221" r="4" fill="#134f67"/>
+<text x="67" y="251" text-anchor="end" font-size="12">92006</text><path d="M76 247H133.6000" stroke="#465c69"/><circle cx="133.6000" cy="247" r="4" fill="#134f67"/>
+<text x="67" y="277" text-anchor="end" font-size="12">92007</text><path d="M76 273H306.4000" stroke="#465c69"/><circle cx="306.4000" cy="273" r="4" fill="#134f67"/>
+<text x="67" y="303" text-anchor="end" font-size="12">92008</text><path d="M76 299H76.0000" stroke="#465c69"/><circle cx="76.0000" cy="299" r="4" fill="#134f67"/>
+<text x="67" y="329" text-anchor="end" font-size="12">92009</text><path d="M76 325H76.0000" stroke="#465c69"/><circle cx="76.0000" cy="325" r="4" fill="#134f67"/>
+<text x="67" y="355" text-anchor="end" font-size="12">92010</text><path d="M76 351H119.2000" stroke="#465c69"/><circle cx="119.2000" cy="351" r="4" fill="#134f67"/>
+<text x="67" y="381" text-anchor="end" font-size="12">92011</text><path d="M76 377H176.8000" stroke="#465c69"/><circle cx="176.8000" cy="377" r="4" fill="#134f67"/>
+<text x="501" y="61">32 controls, budget 10</text>
+<path d="M501 80v307" stroke="#ccd2d4"/>
+<text x="501" y="406" font-size="12" text-anchor="middle">0</text>
+<path d="M573 80v307" stroke="#ccd2d4"/>
+<text x="573" y="406" font-size="12" text-anchor="middle">0.25</text>
+<path d="M645 80v307" stroke="#ccd2d4"/>
+<text x="645" y="406" font-size="12" text-anchor="middle">0.5</text>
+<path d="M717 80v307" stroke="#ccd2d4"/>
+<text x="717" y="406" font-size="12" text-anchor="middle">0.75</text>
+<path d="M789 80v307" stroke="#ccd2d4"/>
+<text x="789" y="406" font-size="12" text-anchor="middle">1</text>
+<text x="492" y="95" text-anchor="end" font-size="12">92100</text><path d="M501 91H570.1200" stroke="#465c69"/><circle cx="570.1200" cy="91" r="4" fill="#134f67"/>
+<text x="492" y="121" text-anchor="end" font-size="12">92101</text><path d="M501 117H616.2000" stroke="#465c69"/><circle cx="616.2000" cy="117" r="4" fill="#134f67"/>
+<text x="492" y="147" text-anchor="end" font-size="12">92102</text><path d="M501 143H662.2800" stroke="#465c69"/><circle cx="662.2800" cy="143" r="4" fill="#134f67"/>
+<text x="492" y="173" text-anchor="end" font-size="12">92103</text><path d="M501 169H662.2800" stroke="#465c69"/><circle cx="662.2800" cy="169" r="4" fill="#134f67"/>
+<text x="492" y="199" text-anchor="end" font-size="12">92104</text><path d="M501 195H542.4720" stroke="#465c69"/><circle cx="542.4720" cy="195" r="4" fill="#134f67"/>
+<text x="492" y="225" text-anchor="end" font-size="12">92105</text><path d="M501 221H570.1200" stroke="#465c69"/><circle cx="570.1200" cy="221" r="4" fill="#134f67"/>
+<text x="492" y="251" text-anchor="end" font-size="12">92106</text><path d="M501 247H705.4800" stroke="#465c69"/><circle cx="705.4800" cy="247" r="4" fill="#134f67"/>
+<text x="492" y="277" text-anchor="end" font-size="12">92107</text><path d="M501 273H616.2000" stroke="#465c69"/><circle cx="616.2000" cy="273" r="4" fill="#134f67"/>
+<text x="492" y="303" text-anchor="end" font-size="12">92108</text><path d="M501 299H547.0800" stroke="#465c69"/><circle cx="547.0800" cy="299" r="4" fill="#134f67"/>
+<text x="492" y="329" text-anchor="end" font-size="12">92109</text><path d="M501 325H645.7200" stroke="#465c69"/><circle cx="645.7200" cy="325" r="4" fill="#134f67"/>
+<text x="492" y="355" text-anchor="end" font-size="12">92110</text><path d="M501 351H558.6000" stroke="#465c69"/><circle cx="558.6000" cy="351" r="4" fill="#134f67"/>
+<text x="492" y="381" text-anchor="end" font-size="12">92111</text><path d="M501 377H670.9200" stroke="#465c69"/><circle cx="670.9200" cy="377" r="4" fill="#134f67"/>
+<text x="20" y="438" font-size="13">Row labels are synthetic instance seeds. Zero denotes a match to the stored reference.</text></g></svg>
