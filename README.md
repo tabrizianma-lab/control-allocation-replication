@@ -7,10 +7,11 @@
 From the repository root, with Python 3.11 and assertions enabled:
 
 ```bash
+python -m pip install -r requirements.txt
 python verify.py
 ```
 
-No downloads, packages, API keys or solver installation are needed for this check. It verifies SHA-256 digests, independently recomputes cost and risk for **2,196 allocations on 84 frozen instances**, regenerates the three service-case tables and tests selected cases against hand-derived expectations. It also checks the external benchmark matrices, compares the neutral-move solver against frozen synthetic cases, and rescores the archived external allocations. Success ends with `PASS: all requested checks completed`; failures exit nonzero. Regenerated files live in a temporary directory, not in the checkout.
+Only integrity-only mode needs no packages. The default command regenerates the workbook and SVG (it requires openpyxl). It checks SHA-256 for the listed code and frozen input files, not generated artifacts, independently recomputes cost and risk for **2,196 allocations on 84 frozen instances**, regenerates the three service-case tables and tests selected cases against hand-derived expectations. It also checks the external benchmark matrices, compares the neutral-move solver against frozen synthetic cases, and rescores the archived external allocations. Success ends with `PASS: all requested checks completed`; failures exit nonzero. Regenerated files live in a temporary directory, not in the checkout.
 
 ## Regenerate the primary experiment
 
@@ -56,4 +57,4 @@ The following are independent entry points. **Use a disposable copy for these co
 
 The primary instance data are generated locally; no host–CVE records or operational network data are required. The external set-cover matrices are from [J. E. Beasley's OR-Library](https://people.brunel.ac.uk/~mastjjb/jeb/orlib/scpinfo.html); retain the [source license](experiments/set-cover-data/input/LICENSE-source.txt). The service inputs come from [RTS-GMLC at the pinned revision](https://github.com/GridMod/RTS-GMLC/tree/3ece0d3725c844056132393ee252b3083dd4eab4), credited to DOE/NREL/ALLIANCE; retain the [complete source notice](service/data/README.md). These notices apply to their respective inputs, not to the repository as a whole. No additional repository-wide license is asserted here.
 
-`SHA256SUMS` identifies the files in this snapshot. If citing a GitHub copy, identify the exact commit or the DOI of the archived version, rather than a moving branch.
+`SHA256SUMS` covers the listed Python sources, dependency specification, input inventory and frozen inputs (including archived tables designated as inputs under `experiments/cover-cost/input/`). It is not a whole-archive manifest. The historical `primary/SHA256.json` is not used by these checks. If citing a GitHub copy, identify the exact commit or the DOI of the archived version, rather than a moving branch.
