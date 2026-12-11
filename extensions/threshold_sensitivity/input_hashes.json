@@ -1,0 +1,10 @@
+{
+  "primary/data/instances.json": "d607afaca046beb19e302f9a6dc55528ed6cdedac7dad821c1632f27f06de4b1",
+  "primary/reference/allocations.csv": "ec7c7c2f5e93a3afd1ab25a3ff28265b56e541b4f61ffe90c5d94ef216297eee",
+  "experiments/cover-cost/out/results.csv": "f8dfde0dce9bcc33d5a79d00660f6c823757a742440d8fcf49667bbdad92123f",
+  "experiments/route-overlap/results.csv": "afe6dd941a8ae3bfa0a1de126b752fa8a6794f37afa5228eebd97ac0d6d292b2",
+  "service/portfolios.csv": "ebe5fc038ed803cb888a362988d6f51189f66f0578c93196b90c7cba5b39d9d1",
+  "primary/code/run_v2_coverage_science.py": "9474aa8fbd7259358a26a30e4d1c5251e88ece98a0bd91e6cae0980150ae3fba",
+  "primary/code/run_v2_multiroute.py": "0778346c6cc7e33ee0848fe328f4f092eaf251889fa671385292fad7b4001326",
+  "primary/code/run_v2_multiroute_compare.py": "5868f5d3db4059a4156f97f59808759e5a94807630d2b561a1607bf8c883add6"
+}

@@ -1,0 +1,6 @@
+design,metric,n,mean,negative,zero,positive
+budget_overlap,optimum,16,0.03937500000000003,3,6,7
+budget_severity,Coverage gap,60,-0.03246666666666667,21,27,12
+budget_severity,Pair + swap gap,60,-0.01411041666666666,11,43,6
+budget_severity,optimum,60,0.15563333333333332,9,3,48
+load_efficacy,two-slot spread (MWh),1,21.599999999999987,0,0,1
